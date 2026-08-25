@@ -1,0 +1,9 @@
+﻿--extra-index-url https://download.pytorch.org/whl/cpu
+pandas==3.0.5
+fastapi==0.141.1
+uvicorn==0.52.3
+torch==2.11.0
+torchvision==0.26.0
+pillow==12.2.0
+python-multipart==0.0.32
+nltk==3.10.3

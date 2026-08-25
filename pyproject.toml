@@ -1,0 +1,18 @@
+[project]
+name = "task4-image-captioning"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.141.1",
+    "matplotlib>=3.11.1",
+    "nltk>=3.10.3",
+    "numpy>=2.4.6",
+    "pandas>=3.0.5",
+    "pillow>=12.3.0",
+    "python-multipart>=0.0.32",
+    "torch>=2.13.0",
+    "torchvision>=0.28.0",
+    "tqdm>=4.70.0",
+    "uvicorn>=0.52.3",
+]

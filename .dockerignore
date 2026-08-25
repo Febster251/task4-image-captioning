@@ -1,0 +1,11 @@
+﻿data/
+*.pt
+!models/decoder_best.pt
+notebooks/
+*.ipynb
+reports/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.git/
